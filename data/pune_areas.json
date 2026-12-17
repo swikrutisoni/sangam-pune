@@ -1,0 +1,27 @@
+
+[
+  {"id": "baner", "name": "Baner", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "aundh", "name": "Aundh", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "balewadi", "name": "Balewadi", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "pashan", "name": "Pashan", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "wakad", "name": "Wakad", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
+
+  {"id": "kothrud", "name": "Kothrud", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "karve_nagar", "name": "Karve Nagar", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "erandwane", "name": "Erandwane", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "deccan", "name": "Deccan", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "shivajinagar", "name": "Shivajinagar", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
+
+  {"id": "swargate", "name": "Swargate", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "camp", "name": "Camp", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "bibwewadi", "name": "Bibwewadi", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "sahakar_nagar", "name": "Sahakar Nagar", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "kondhwa", "name": "Kondhwa", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
+
+  {"id": "koregaon_park", "name": "Koregaon Park", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "kalyani_nagar", "name": "Kalyani Nagar", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "viman_nagar", "name": "Viman Nagar", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "kharadi", "name": "Kharadi", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "mundhwa", "name": "Mundhwa", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
+  {"id": "hadapsar", "name": "Hadapsar", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null}
+]
