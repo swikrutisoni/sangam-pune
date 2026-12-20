@@ -1,5 +1,11 @@
+
 from fastapi import FastAPI, HTTPException
+
 from app.services.data_service import get_all_areas, get_all_venues
+from app.schemas.area import AreaSchema
+from app.schemas.venue import VenueSchema
+from app.schemas.plan import PlanSchema
+
 
 app = FastAPI(
     title="Sangam API",
@@ -22,6 +28,7 @@ def health_check():
         "status": "healthy"
     }
 
+
 @app.get("/areas")
 def get_areas():
     areas = get_all_areas()
@@ -30,7 +37,9 @@ def get_areas():
         "total_areas": len(areas),
         "areas": areas
     }
-@app.get("/areas/{area_id}")
+
+
+@app.get("/areas/{area_id}", response_model=AreaSchema)
 def get_area_by_id(area_id: str):
     areas = get_all_areas()
 
@@ -43,6 +52,7 @@ def get_area_by_id(area_id: str):
         detail="Area not found"
     )
 
+
 @app.get("/venues")
 def get_venues():
     venues = get_all_venues()
@@ -53,9 +63,7 @@ def get_venues():
     }
 
 
-
-
-@app.get("/venues/{venue_id}")
+@app.get("/venues/{venue_id}", response_model=VenueSchema)
 def get_venue_by_id(venue_id: str):
     venues = get_all_venues()
 
@@ -69,3 +77,6 @@ def get_venue_by_id(venue_id: str):
     )
 
 
+@app.post("/plans/validate", response_model=PlanSchema)
+def validate_plan(plan: PlanSchema):
+    return plan
