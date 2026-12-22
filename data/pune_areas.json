@@ -1,27 +1,170 @@
-
 [
-  {"id": "baner", "name": "Baner", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "aundh", "name": "Aundh", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "balewadi", "name": "Balewadi", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "pashan", "name": "Pashan", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "wakad", "name": "Wakad", "corridor": "west", "latitude": null, "longitude": null, "center_landmark": null},
-
-  {"id": "kothrud", "name": "Kothrud", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "karve_nagar", "name": "Karve Nagar", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "erandwane", "name": "Erandwane", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "deccan", "name": "Deccan", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "shivajinagar", "name": "Shivajinagar", "corridor": "central_west", "latitude": null, "longitude": null, "center_landmark": null},
-
-  {"id": "swargate", "name": "Swargate", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "camp", "name": "Camp", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "bibwewadi", "name": "Bibwewadi", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "sahakar_nagar", "name": "Sahakar Nagar", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "kondhwa", "name": "Kondhwa", "corridor": "south_central", "latitude": null, "longitude": null, "center_landmark": null},
-
-  {"id": "koregaon_park", "name": "Koregaon Park", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "kalyani_nagar", "name": "Kalyani Nagar", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "viman_nagar", "name": "Viman Nagar", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "kharadi", "name": "Kharadi", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "mundhwa", "name": "Mundhwa", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null},
-  {"id": "hadapsar", "name": "Hadapsar", "corridor": "east", "latitude": null, "longitude": null, "center_landmark": null}
+  {
+  "id": "baner",
+  "name": "Baner",
+  "corridor": "west",
+  "latitude": 18.55997,
+  "longitude": 73.78752,
+  "center_landmark": "Baner Gaon"
+},
+  {
+  "id": "aundh",
+  "name": "Aundh",
+  "corridor": "west",
+  "latitude": 18.560701021410605,
+  "longitude": 73.80914028287893,
+  "center_landmark": "Parihar Chowk"
+},
+  {
+    "id": "balewadi",
+    "name": "Balewadi",
+    "corridor": "west",
+    "latitude": null,
+    "longitude": null,
+    "center_landmark": null
+  },
+  {
+  "id": "pashan",
+  "name": "Pashan",
+  "corridor": "west",
+  "latitude": 18.53792442574588,
+  "longitude": 73.79631419556654,
+  "center_landmark": "Pashan Circle"
+},
+ {
+  "id": "wakad",
+  "name": "Wakad",
+  "corridor": "west",
+  "latitude": 18.598057928583565,
+  "longitude": 73.76370738650755,
+  "center_landmark": "Wakad Chowk"
+},
+  {
+  "id": "kothrud",
+  "name": "Kothrud",
+  "corridor": "central-west",
+  "latitude": 18.507069871920297,
+  "longitude": 73.79541327106995,
+  "center_landmark": "Kothrud Depot"
+},
+  {
+  "id": "karve_nagar",
+  "name": "Karve Nagar",
+  "corridor": "central-west",
+  "latitude": 18.48940485141737,
+  "longitude": 73.8143669,
+  "center_landmark": "Karve Nagar Chowk"
+},
+  {
+  "id": "erandwane",
+  "name": "Erandwane",
+  "corridor": "central-west",
+  "latitude": 18.508140,
+  "longitude": 73.831301,
+  "center_landmark": "Nal Stop"
+},
+  {
+  "id": "deccan",
+  "name": "Deccan",
+  "corridor": "central-west",
+  "latitude": 18.516460200536812,
+  "longitude": 73.8399740280071,
+  "center_landmark": "Deccan Gymkhana"
+},
+  {
+  "id": "shivajinagar",
+  "name": "Shivajinagar",
+  "corridor": "central-west",
+  "latitude": 18.53270,
+  "longitude": 73.84949,
+  "center_landmark": "Shivajinagar Railway Station"
+},
+{
+  "id": "swargate",
+  "name": "Swargate",
+  "corridor": "south-central",
+  "latitude": 18.49996,
+  "longitude": 73.85901,
+  "center_landmark": "Swargate MSRTC Bus Stand"
+},
+{
+  "id": "camp",
+  "name": "Camp",
+  "corridor": "south-central",
+  "latitude": 18.51101,
+  "longitude": 73.88006,
+  "center_landmark": "East Street"
+},
+{
+  "id": "bibwewadi",
+  "name": "Bibwewadi",
+  "corridor": "south-central",
+  "latitude": 18.48283,
+  "longitude": 73.87912,
+  "center_landmark": "Approximate Bibwewadi locality point - verify"
+},
+{
+  "id": "sahakar_nagar",
+  "name": "Sahakar Nagar",
+  "corridor": "south-central",
+  "latitude": 18.49008,
+  "longitude": 73.84753,
+  "center_landmark": "Sahakar Nagar locality reference"
+},
+{
+  "id": "kondhwa",
+  "name": "Kondhwa",
+  "corridor": "south-central",
+  "latitude": 18.47799,
+  "longitude": 73.89406,
+  "center_landmark": "Kondhwa locality reference"
+},
+{
+  "id": "koregaon_park",
+  "name": "Koregaon Park",
+  "corridor": "east",
+  "latitude": 18.53772,
+  "longitude": 73.89299,
+  "center_landmark": "Koregaon Park locality reference"
+},
+{
+  "id": "kalyani_nagar",
+  "name": "Kalyani Nagar",
+  "corridor": "east",
+  "latitude": 18.54814,
+  "longitude": 73.90255,
+  "center_landmark": "Kalyani Nagar locality reference"
+},
+{
+  "id": "viman_nagar",
+  "name": "Viman Nagar",
+  "corridor": "east",
+  "latitude": 18.57039,
+  "longitude": 73.91333,
+  "center_landmark": "Viman Nagar locality reference"
+},
+{
+  "id": "kharadi",
+  "name": "Kharadi",
+  "corridor": "east",
+  "latitude": 18.55128,
+  "longitude": 73.94166,
+  "center_landmark": "Kharadi locality reference"
+},
+{
+  "id": "mundhwa",
+  "name": "Mundhwa",
+  "corridor": "east",
+  "latitude": 18.53432,
+  "longitude": 73.92983,
+  "center_landmark": "Mundhwa locality reference"
+},
+{
+  "id": "hadapsar",
+  "name": "Hadapsar",
+  "corridor": "east",
+  "latitude": 18.50029,
+  "longitude": 73.93920,
+  "center_landmark": "Hadapsar Gadital Bus Stand"
+}
 ]
